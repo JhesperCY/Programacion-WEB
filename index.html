@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Demo</title>
+
+    <!-- Enlazar el HTML con CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <main>
+        <h1>Calcular el promedio de TPW</h1>
+        <form action="">
+            <div>
+                <label for="">Ingresa nota de APF1 (20%)</label>
+                <input type="text" id="apf1">
+                <span id="errorNota1"></span>
+            </div>
+            <div>
+                <label for="">Ingresa nota de APF2 (20%)</label>
+                <input type="text" id="apf2">
+                <span id="errorNota2"></span>
+            </div>
+            <div>
+                <label for="">Ingresa nota de APF3 (20%)</label>
+                <input type="text" id="apf3">
+                <span id="errorNota3"></span>
+            </div>
+            <div>
+                <label for="">Ingresa nota de Exp.Proyecto (40%)</label>
+                <input type="text" id="exp">
+                <span id="errorNota4"></span>
+            </div>
+
+            <div>
+                <p id="erroresGenerales"></p>
+            </div>
+
+            <button onclick="calcularPromedio()" type="button">Calcular promedio</button>
+
+            <div id="resultado"></div>
+        </form>
+    </main>
+
+    <!-- Enlazar el HTML con la librería javascript -->
+    <script src="assets/js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+body {
+    background-color: #d4d4d4;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+}
+
+
+main {
+    background-color: #ffffff;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    box-shadow: 0px 8px 24px #000000;
+}
+
+h1 {
+    color: #00bfff;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label, input, button {
+    margin-bottom: 10px;
+    padding: 5px 10px;
+    font: inherit;
+}
+
+input {
+    width: 20px;
+}
+
+#errorNota1, #errorNota2, #errorNota3,
+#errorNota4, #erroresGenerales {
+    color: red;
+    font-weight: bold;
+    padding-left: 10px;
+}
+
+#resultado {
+    text-align: center;
+    line-height: 2; /* Interlineado */
+}
+
+
